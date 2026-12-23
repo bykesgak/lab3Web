@@ -1,0 +1,54 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+    background-color: #f2f4f7;
+    color: #202c3a;
+}
+
+header,
+footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    height: 56px;
+    line-height: 56px;
+    text-align: center;
+    background-color: #17283e;
+    color: white;
+}
+
+header {
+    top: 0;
+}
+
+footer {
+    bottom: 0;
+}
+
+nav a {
+    padding: 8px 12px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+.selected_menu {
+    background-color: #395c83;
+}
+
+main {
+    max-width: 700px;
+    margin: 76px auto;
+    padding: 0 16px;
+}
+
+figure {
+    margin: 16px 0;
+}
+
+.space-photo {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+}
